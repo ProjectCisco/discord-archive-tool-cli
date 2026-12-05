@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@discordjs/rest": "2.6.3",
-    "discord-api-types": "0.38.60"
+    "discord-api-types": "0.38.62"
   },
   "devDependencies": {
     "@types/node": "24.19.2",
